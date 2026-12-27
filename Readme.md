@@ -12,5 +12,9 @@ C ile yazılmış, devamsızlık takip eden konsol uygulaması.
 Windows'ta Releases kısmından yoklama.exe indirip çalıştırabilirsin.
 
 Kendin derlemek istersen:
+
+...
+
 gcc yoklama.c -o yoklama
 ./yoklama
+...
